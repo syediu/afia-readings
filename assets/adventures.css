@@ -1,0 +1,112 @@
+.art{aspect-ratio:1;flex:none;background-repeat:no-repeat;background-size:300% 200%;mix-blend-mode:multiply}
+.art.first{background-image:url(./art/first.webp)}
+.art.more{background-image:url(./art/more.webp)}
+.front{width:min(41vw,63vh)}
+.reveal{width:min(52vh,65vw)}
+.prize{width:min(33vw,44vh)}
+.teacher{width:min(28vw,25vh)}
+.newlesson .kicker{letter-spacing:.07em;font-size:clamp(13px,1.15vw,22px)}
+.newlesson .meta{max-width:44vw;line-height:1.35}
+.shelfrow em{display:block;color:#4b676b;font-size:.86em;line-height:1.25;font-style:normal}
+.shelfrow{padding:12px 10px}
+.shelfrow span{line-height:1.3}
+.shelfrow b{color:var(--teal);flex-basis:32px}
+.mobileTime{display:none}
+.newlesson .word{font-size:min(36vh,31vw)}
+.newlesson .word.split,.newlesson .word.merging{font-size:min(35vh,28vw)}
+.newlesson .word.single{font-size:min(39vh,50vw)}
+.newlesson .word.long{font-size:min(33vh,23vw)}
+.newlesson .pick.wide{font-size:min(8vw,14vh);padding:.2em .23em;min-width:3.4em}
+.newlesson .kind-pick .feedback{font-size:clamp(16px,2.5vw,32px)}
+.compare>div{display:flex;gap:7vw;align-items:center;justify-content:center}
+.compare>div>span{font:min(14vw,28vh)/1.35 Print,sans-serif;letter-spacing:.01em}
+.compare>p,.assess>p,.clue,.readpage p{color:#38585a;font-size:clamp(18px,min(3vw,4vh),44px);line-height:1.25;text-wrap:balance}
+.compare>p{margin:0 auto 3vh}
+.spell,.assess,.readpage,.summary{display:flex;align-items:center;justify-content:center;gap:2.6vh;flex-direction:column;width:100%}
+.spell .clue{max-width:90%}
+.boxes,.tiles,.spellbar{display:flex;justify-content:center;gap:1.1vw;align-items:center}
+.boxes span,.tile{display:flex;justify-content:center;align-items:center;font: min(9vh,8.8vw)/1 Print,sans-serif;min-height:0;height:1.45em;width:1.52em;border-radius:.22em;padding:0}
+.boxes span{background:#eaf1ea;border:2px dashed #a4bfb1;color:var(--ink)}
+.boxes .won{border:2px solid #188c71;background:#e1f4da;color:var(--teal)}
+.tile{background:#fff6dd;border:1.5px solid #efc170;box-shadow:0 4px #e5b361}
+.tile:disabled{box-shadow:none}
+.spellbar{gap:2vw;margin-top:6px;font-size:clamp(16px,min(2vw,3vh),28px)}
+.spellbar #feedback{width:min(45vw,21em);color:var(--teal)}
+.readpage{gap:4vh}
+.readpage>div{max-width:98%;font:min(7.5vw,11vh)/1.4 Print,sans-serif;letter-spacing:-.025em;text-wrap:balance}
+.readpage b{color:#007263}
+.alllines>div{font-size:min(4.5vw,7vh);line-height:1.42;text-align:left}
+.readpage p{color:#456365}
+.assess .word{font-size:min(26vw,29vh)}
+.assess .row{font-size:clamp(17px,min(2.1vw,3.5vh),30px)}
+.summary{max-width:950px;gap:1.6vh}
+.summary h2{font-size:clamp(24px,min(5vw,7vh),74px)}
+.summary .lineup{font:clamp(20px,min(3vw,4.5vh),46px)/1.3 Print,sans-serif}
+.summary .lineup small{display:block;font:clamp(15px,2vh,21px)/1.3 Round,sans-serif;color:#4e6265}
+.summary p{font-size:clamp(16px,min(2vw,3vh),28px);text-wrap:balance}
+.newlesson main:has(#hint:not([hidden])) #hint{max-height:76%;overflow:auto;border:1px solid #e8d8a2}
+@media(orientation:portrait){
+ .mobileTime{display:inline}
+ .newlesson .meta{max-width:94vw;font-size:clamp(15px,3.8vw,22px)}
+ .newlesson .intro{gap:2.4vh}
+ .newlesson .kicker{font-size:clamp(12px,3.1vw,20px);letter-spacing:.04em}
+ .newlesson .kicker:before{display:none}
+ .front{width:min(70vw,33vh)}.prize{width:min(63vw,32vh)}
+ .newlesson .word{font-size:34vw}
+ .newlesson .word.single{font-size:52vw}
+ .newlesson .word.long{font-size:23vw}
+ .compare>div{flex-direction:column;gap:3vh}
+ .compare>div>span{font-size:24vw}
+ .compare>p{max-width:85vw}
+ .boxes span,.tile{font-size:11vw}
+ .boxes,.tiles{gap:1.7vw}
+ .spellbar{gap:1vw}
+ .spellbar button{font-size:15px}
+ .alllines>div{font-size:min(7vw,4.5vh);line-height:1.3}
+ .alllines>div>div{margin-bottom:.5em}
+ .readpage:not(.alllines)>div{font-size:10vw}
+ .summary{gap:2.5vh}
+ .summary .lineup{font-size:clamp(18px,6vw,32px)}
+ .newlesson footer .counter{font-size:13px}
+ .newlesson footer .solid,.newlesson footer .out{padding:.65em .78em}
+ .newlesson footer{font-size:15px}
+}
+@media(max-height:525px) and (orientation:landscape){
+ .newlesson .kicker{font-size:13px}
+ .newlesson .meta{font-size:15px;max-width:50vw}
+ .newlesson .intro{gap:2.1vh}
+ .teacher{width:17vh}
+ .reveal{width:43vh}
+ .spell,.assess,.readpage{gap:1.7vh}
+ .tile,.boxes span{font-size:8.4vh}
+ .spellbar button{padding:4px 10px;min-height:36px}
+ .alllines>div{font-size:min(4.4vw,6.7vh)}
+ .compare>div>span{font-size:22vh}
+ .assess .word{font-size:24vh}
+ .summary{gap:1vh}
+ .summary .kicker{display:none}
+ .summary h2{font-size:6.5vh}
+ .summary .lineup{font-size:5.6vh}
+ .summary .lineup small{display:inline;margin-right:1em}
+ .summary button{min-height:34px;padding:5px 15px;font-size:16px}
+}
+@media(max-height:315px) and (orientation:landscape){
+ .newlesson .intro{gap:1vh}.newlesson .kicker{font-size:12px}
+ .summary p,.alllines p{display:none}
+ .assess .word{font-size:21vh}.readpage>div{font-size:9vh}
+ .tile,.boxes span{font-size:7.6vh}
+ .spell .clue,.assess>p{font-size:16px}
+ .newlesson .meta{font-size:14px}
+}
+@media(max-width:355px){
+ .newlesson .actions{font-size:14px}.newlesson .solid{padding:.7em 1em}
+ .mobileTime{display:block}
+ .newlesson footer .counter{font-size:12px}
+}
+.newlesson .dot:after{bottom:-.09em}
+.newlesson .track:after{bottom:-.07em}
+.newlesson .kind-panel .panel p{max-width:33em}
+.newlesson .kind-assess .word{max-width:90vw}
+@media(max-height:360px) and (orientation:landscape){
+.newlesson .summary .kicker{display:flex;font-size:12px}.summary .lineup{line-height:1.1}
+}
